@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Nizam Hurdacılık hizmet bölgeleri</name>
+<description>Bursa ilçe merkezleri (yaklaşık koordinatlar). Telefon: 0534 619 51 53</description>
+<Placemark><name>Yıldırım hurda alımı</name><description>https://www.bursahurdacinizam.com.tr/yildirim-hurdaci/</description><Point><coordinates>29.11,40.188,0</coordinates></Point></Placemark>
+<Placemark><name>Osmangazi hurda alımı</name><description>https://www.bursahurdacinizam.com.tr/osmangazi-hurdaci/</description><Point><coordinates>29.061,40.1885,0</coordinates></Point></Placemark>
+<Placemark><name>Nilüfer hurda alımı</name><description>https://www.bursahurdacinizam.com.tr/nilufer-hurdaci/</description><Point><coordinates>28.94,40.215,0</coordinates></Point></Placemark>
+<Placemark><name>Gürsu hurda alımı</name><description>https://www.bursahurdacinizam.com.tr/gursu-hurdaci/</description><Point><coordinates>29.191,40.218,0</coordinates></Point></Placemark>
+<Placemark><name>Kestel hurda alımı</name><description>https://www.bursahurdacinizam.com.tr/kestel-hurdaci/</description><Point><coordinates>29.213,40.198,0</coordinates></Point></Placemark>
+<Placemark><name>Mudanya hurda alımı</name><description>https://www.bursahurdacinizam.com.tr/mudanya-hurdaci/</description><Point><coordinates>28.883,40.376,0</coordinates></Point></Placemark>
+<Placemark><name>Gemlik hurda alımı</name><description>https://www.bursahurdacinizam.com.tr/gemlik-hurdaci/</description><Point><coordinates>29.156,40.431,0</coordinates></Point></Placemark>
+<Placemark><name>İnegöl hurda alımı</name><description>https://www.bursahurdacinizam.com.tr/inegol-hurdaci/</description><Point><coordinates>29.513,40.078,0</coordinates></Point></Placemark>
+<Placemark><name>Yenişehir hurda alımı</name><description>https://www.bursahurdacinizam.com.tr/yenisehir-hurdaci/</description><Point><coordinates>29.653,40.264,0</coordinates></Point></Placemark>
+<Placemark><name>Orhangazi hurda alımı</name><description>https://www.bursahurdacinizam.com.tr/orhangazi-hurdaci/</description><Point><coordinates>29.308,40.489,0</coordinates></Point></Placemark>
+<Placemark><name>İznik hurda alımı</name><description>https://www.bursahurdacinizam.com.tr/iznik-hurdaci/</description><Point><coordinates>29.721,40.429,0</coordinates></Point></Placemark>
+<Placemark><name>Karacabey hurda alımı</name><description>https://www.bursahurdacinizam.com.tr/karacabey-hurdaci/</description><Point><coordinates>28.36,40.215,0</coordinates></Point></Placemark>
+<Placemark><name>Mustafakemalpaşa hurda alımı</name><description>https://www.bursahurdacinizam.com.tr/mustafakemalpasa-hurdaci/</description><Point><coordinates>28.408,40.038,0</coordinates></Point></Placemark>
+<Placemark><name>Orhaneli hurda alımı</name><description>https://www.bursahurdacinizam.com.tr/orhaneli-hurdaci/</description><Point><coordinates>28.989,39.903,0</coordinates></Point></Placemark>
+<Placemark><name>Keles hurda alımı</name><description>https://www.bursahurdacinizam.com.tr/keles-hurdaci/</description><Point><coordinates>29.231,39.913,0</coordinates></Point></Placemark>
+<Placemark><name>Büyükorhan hurda alımı</name><description>https://www.bursahurdacinizam.com.tr/buyukorhan-hurdaci/</description><Point><coordinates>28.887,39.77,0</coordinates></Point></Placemark>
+<Placemark><name>Harmancık hurda alımı</name><description>https://www.bursahurdacinizam.com.tr/harmancik-hurdaci/</description><Point><coordinates>29.151,39.678,0</coordinates></Point></Placemark>
+</Document>
+</kml>

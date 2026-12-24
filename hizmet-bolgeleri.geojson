@@ -1,0 +1,260 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "ad": "Yıldırım",
+    "sayfa": "https://www.bursahurdacinizam.com.tr/yildirim-hurdaci/",
+    "not": "ilçe merkezi, yaklaşık"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.11,
+     40.188
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ad": "Osmangazi",
+    "sayfa": "https://www.bursahurdacinizam.com.tr/osmangazi-hurdaci/",
+    "not": "ilçe merkezi, yaklaşık"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.061,
+     40.1885
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ad": "Nilüfer",
+    "sayfa": "https://www.bursahurdacinizam.com.tr/nilufer-hurdaci/",
+    "not": "ilçe merkezi, yaklaşık"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.94,
+     40.215
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ad": "Gürsu",
+    "sayfa": "https://www.bursahurdacinizam.com.tr/gursu-hurdaci/",
+    "not": "ilçe merkezi, yaklaşık"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.191,
+     40.218
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ad": "Kestel",
+    "sayfa": "https://www.bursahurdacinizam.com.tr/kestel-hurdaci/",
+    "not": "ilçe merkezi, yaklaşık"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.213,
+     40.198
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ad": "Mudanya",
+    "sayfa": "https://www.bursahurdacinizam.com.tr/mudanya-hurdaci/",
+    "not": "ilçe merkezi, yaklaşık"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.883,
+     40.376
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ad": "Gemlik",
+    "sayfa": "https://www.bursahurdacinizam.com.tr/gemlik-hurdaci/",
+    "not": "ilçe merkezi, yaklaşık"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.156,
+     40.431
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ad": "İnegöl",
+    "sayfa": "https://www.bursahurdacinizam.com.tr/inegol-hurdaci/",
+    "not": "ilçe merkezi, yaklaşık"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.513,
+     40.078
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ad": "Yenişehir",
+    "sayfa": "https://www.bursahurdacinizam.com.tr/yenisehir-hurdaci/",
+    "not": "ilçe merkezi, yaklaşık"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.653,
+     40.264
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ad": "Orhangazi",
+    "sayfa": "https://www.bursahurdacinizam.com.tr/orhangazi-hurdaci/",
+    "not": "ilçe merkezi, yaklaşık"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.308,
+     40.489
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ad": "İznik",
+    "sayfa": "https://www.bursahurdacinizam.com.tr/iznik-hurdaci/",
+    "not": "ilçe merkezi, yaklaşık"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.721,
+     40.429
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ad": "Karacabey",
+    "sayfa": "https://www.bursahurdacinizam.com.tr/karacabey-hurdaci/",
+    "not": "ilçe merkezi, yaklaşık"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.36,
+     40.215
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ad": "Mustafakemalpaşa",
+    "sayfa": "https://www.bursahurdacinizam.com.tr/mustafakemalpasa-hurdaci/",
+    "not": "ilçe merkezi, yaklaşık"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.408,
+     40.038
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ad": "Orhaneli",
+    "sayfa": "https://www.bursahurdacinizam.com.tr/orhaneli-hurdaci/",
+    "not": "ilçe merkezi, yaklaşık"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.989,
+     39.903
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ad": "Keles",
+    "sayfa": "https://www.bursahurdacinizam.com.tr/keles-hurdaci/",
+    "not": "ilçe merkezi, yaklaşık"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.231,
+     39.913
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ad": "Büyükorhan",
+    "sayfa": "https://www.bursahurdacinizam.com.tr/buyukorhan-hurdaci/",
+    "not": "ilçe merkezi, yaklaşık"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.887,
+     39.77
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ad": "Harmancık",
+    "sayfa": "https://www.bursahurdacinizam.com.tr/harmancik-hurdaci/",
+    "not": "ilçe merkezi, yaklaşık"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.151,
+     39.678
+    ]
+   }
+  }
+ ]
+}
